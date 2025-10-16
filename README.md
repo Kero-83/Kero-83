@@ -27,7 +27,7 @@ Currently studying at FCIS ASU.<br>
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a>
 
 
-<!-- ![Kero-83's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kero-83&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=tokyonight) -->
+ ![Kero-83's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kero-83&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=tokyonight)
 <!-- ![Kero-83's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kero-83&show_icons=true&theme=tokyonight) -->
 
 <!--
