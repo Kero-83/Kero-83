@@ -34,13 +34,14 @@ Entry-level **Software Development Engineer** and recent **Computer & Informatio
   <a href="https://discordapp.com/users/474334372867211264"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <br />
   <a href="https://codeforces.com/profile/_KAKASHI"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/kerosarwat83/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.hackerrank.com/profile/kerosarwat83"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
   <a href="https://icpc.global/ICPCID/QEE0GQTGWA89"><img src="https://img.shields.io/badge/ICPC-1B3A6B?style=for-the-badge&logo=icpc&logoColor=white" alt="ICPC" /></a>
 </p>
 
 ---
 
+<!--
 ## 💼 Experience
 
 **Software Engineer Intern**, Akhnaton Trading and Distribution (EVA Group Limited) · Aug 2025 – Sep 2025
@@ -48,6 +49,7 @@ Entry-level **Software Development Engineer** and recent **Computer & Informatio
 - Engineered a prototype **on-premise Arabic RAG chatbot** using Python, Flask, LangChain, ChromaDB and self-hosted Ollama LLMs, letting staff in 8 internal departments query documents without cloud API calls
 - Built and deployed **three internal IT-operations tools in the first two weeks**: a UI deployment script, a Linux server auditing service (health monitoring, configuration drift, vulnerabilities) and a storage alerting tool
 - Worked with the company's AI team to develop and evaluate internal generative AI solutions
+-->
 
 ---
 
@@ -128,8 +130,8 @@ Team-developed x86 operating system. I worked on:
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-    <img height="170" src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+  <a href="https://leetcode.com/u/kerosarwat83/">
+    <img height="170" src="https://leetcard.jacoblin.cool/kerosarwat83?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
   </a>
 </p>
 
