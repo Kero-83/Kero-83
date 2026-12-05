@@ -104,7 +104,7 @@ Team-developed x86 operating system. I worked on:
 ## 🎓 Education & Community
 
 - **B.Sc. in Computer and Information Sciences** (Scientific Computing), Ain Shams University · Oct 2022 – Jul 2026
-- **Cloud training:** AWS Basics (KodeKloud), with hands-on labs in S3, EC2 and VPC
+<!-- - **Cloud training:** AWS Basics (KodeKloud), with hands-on labs in S3, EC2 and VPC -->
 - **Linux Committee Member**, Open Source Community (OSC) at Ain Shams University · Oct 2024 – Jul 2026
 - **Languages:** Arabic (native) · English (fluent)
 
